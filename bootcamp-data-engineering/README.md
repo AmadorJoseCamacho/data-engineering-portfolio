@@ -10,7 +10,7 @@ Proyectos prácticos desarrollados durante un bootcamp intensivo de **11 semanas
 | 02 | [Arquitectura medallion: de Bronze a Silver](semana-02-medallion-silver) | Perfilado estadístico, tabla de referencia, tipado, deduplicación con window functions, flags de calidad y validaciones | ✅ |
 | 03 | Próximamente | | 🔜 |
 | 04 | Próximamente | | 🔜 |
-| 05 | Próximamente | | 🔜 |
+| 05 | [Python y PySpark sobre la capa Silver](semana-05-python-pyspark) | Python base, DataFrame API, lazy evaluation, lectura de planes con `explain()` (Catalyst, column pruning, predicate pushdown, shuffle) y comparación API / `spark.sql()` / SQL | ✅ |
 | 06 | Próximamente | | 🔜 |
 | 07 | Próximamente | | 🔜 |
 | 08 | Próximamente | | 🔜 |
@@ -19,7 +19,7 @@ Proyectos prácticos desarrollados durante un bootcamp intensivo de **11 semanas
 
 ## 🧰 Stack
 
-Databricks · Spark SQL · Delta Lake · Unity Catalog
+Databricks · Spark SQL · PySpark · Delta Lake · Unity Catalog
 
 ## 📂 Organización
 
