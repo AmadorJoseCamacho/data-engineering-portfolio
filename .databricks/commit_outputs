@@ -15,5 +15,6 @@
 # **
  
 bootcamp-data-engineering/semana-02-medallion-silver/notebooks/silver_propiedades.ipynb
+bootcamp-data-engineering/semana-03-modelado-gold/notebooks/modelado_gold_y_merge.ipynb
 bootcamp-data-engineering/semana-05-python-pyspark/notebooks/python_para_spark.ipynb
 bootcamp-data-engineering/semana-05-python-pyspark/notebooks/narrow_transformations.ipynb

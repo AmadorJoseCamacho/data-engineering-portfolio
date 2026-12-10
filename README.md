@@ -19,6 +19,7 @@ Portafolio de proyectos de **ingeniería de datos**: ingesta, modelado y calidad
 |---|---|---|
 | [EDA de avisos inmobiliarios: capa Bronze](bootcamp-data-engineering/semana-01-eda-propiedades) | Ingesta de 1,2 M de avisos en arquitectura medallion y diagnóstico de calidad de datos: nulos, centinelas, duplicados y outliers | Databricks, Spark SQL, Unity Catalog, Delta Lake |
 | [Arquitectura medallion: de Bronze a Silver](bootcamp-data-engineering/semana-02-medallion-silver) | Capa Silver de 1,09 M de avisos únicos: tipado, normalización con tabla de referencia, deduplicación, flags de calidad y validaciones automáticas | Databricks, Spark SQL, Delta Lake |
+| [Modelado Gold y cargas incrementales](bootcamp-data-engineering/semana-03-modelado-gold) | Modelo estrella sobre 1,09 M de avisos (5 dimensiones y tabla de hechos) y cargas incrementales con `insert into`, `insert overwrite` y `merge`: upsert, deduplicación con hash y soft delete | Databricks, Spark SQL, Delta Lake |
 | [Python y PySpark sobre la capa Silver](bootcamp-data-engineering/semana-05-python-pyspark) | DataFrame API y lectura de planes de ejecución: lazy evaluation, Catalyst, column pruning, predicate pushdown y shuffle; la misma consulta en API, `spark.sql()` y SQL | Databricks, PySpark, Photon |
 
 ➡️ Todos los proyectos del bootcamp en **[bootcamp-data-engineering](bootcamp-data-engineering)**.
