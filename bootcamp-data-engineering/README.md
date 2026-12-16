@@ -11,7 +11,7 @@ Proyectos prácticos desarrollados durante un bootcamp intensivo de **11 semanas
 | 03 | [Modelado Gold y cargas incrementales](semana-03-modelado-gold) | Modelo estrella (dimensiones, tabla de hechos, calendario generado), `insert into`, `insert overwrite`, hash con MD5 y `merge` (upsert, deduplicación y soft delete) | ✅ |
 | 04 | Próximamente | | 🔜 |
 | 05 | [Python y PySpark sobre la capa Silver](semana-05-python-pyspark) | Python base, DataFrame API, lazy evaluation, lectura de planes con `explain()` (Catalyst, column pruning, predicate pushdown, shuffle) y comparación API / `spark.sql()` / SQL | ✅ |
-| 06 | Próximamente | | 🔜 |
+| 06 | [Capa semántica y liquid clustering](semana-06-capa-semantica) | Consumo de APIs, capa semántica con vistas, backfill de una columna con `alter table` + `merge`, y comparación de tiempos con y sin liquid clustering | ✅ |
 | 07 | Próximamente | | 🔜 |
 | 08 | Próximamente | | 🔜 |
 | 09 | Próximamente | | 🔜 |
